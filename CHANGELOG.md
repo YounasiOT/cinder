@@ -14,3 +14,4 @@
 - 2026-11-25 18:09 — Note today's progress
 - 2026-11-26 09:17 — Adjust spacing in the layout
 - 2026-11-26 11:00 — Refresh the dashboard notes
+- 2026-11-30 14:00 — Clarify form helper text
