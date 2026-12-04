@@ -16,3 +16,4 @@
 - 2026-11-26 11:00 — Refresh the dashboard notes
 - 2026-11-30 14:00 — Clarify form helper text
 - 2026-12-01 09:41 — Review the latest screen changes
+- 2026-12-04 13:07 — Record a follow-up in the notes
