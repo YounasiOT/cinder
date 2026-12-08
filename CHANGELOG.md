@@ -17,3 +17,4 @@
 - 2026-11-30 14:00 — Clarify form helper text
 - 2026-12-01 09:41 — Review the latest screen changes
 - 2026-12-04 13:07 — Record a follow-up in the notes
+- 2026-12-08 09:17 — Refine the main screen copy
