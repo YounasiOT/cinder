@@ -20,3 +20,4 @@
 - 2026-12-08 09:17 — Refine the main screen copy
 - 2026-12-09 09:54 — Adjust spacing in the layout
 - 2026-12-09 14:54 — Refine the main screen copy
+- 2026-12-09 17:30 — Tidy list empty states
