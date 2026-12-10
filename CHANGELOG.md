@@ -22,3 +22,4 @@
 - 2026-12-09 14:54 — Refine the main screen copy
 - 2026-12-09 17:30 — Tidy list empty states
 - 2026-12-10 14:00 — Fix a small layout overlap
+- 2026-12-10 17:27 — Review the latest screen changes
