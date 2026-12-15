@@ -24,3 +24,4 @@
 - 2026-12-10 14:00 — Fix a small layout overlap
 - 2026-12-10 17:27 — Review the latest screen changes
 - 2026-12-14 17:27 — Simplify the header wording
+- 2026-12-15 15:16 — Clarify form helper text
