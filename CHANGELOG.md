@@ -27,3 +27,4 @@
 - 2026-12-15 15:16 — Clarify form helper text
 - 2026-12-17 09:16 — Adjust spacing in the layout
 - 2026-12-17 11:03 — Refine the main screen copy
+- 2026-12-17 14:30 — Note today's progress
